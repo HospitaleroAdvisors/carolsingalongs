@@ -6,7 +6,7 @@ Static directory of carol sing-along events in Windsor, Ontario. Hosted on GitHu
 - `index.html` is the **current year** page (2026). Header, FAQ dropdowns interleaved with event cards, a welcome box, About This Guide, footer. Current order: header, "What is a carol sing-along?" dropdown, event cards (date order) with the welcome box and "What do you get out of a sing-along?" dropdown placed between them, About This Guide, footer. As more events are added, keep the dropdowns and welcome box spread between cards rather than bunched together.
 - `2025.html` is the **archive** of last year. Has a banner at the top linking back to `index.html`. Treat as frozen; only fix real errors.
 - `images/<year>/` holds flyers (`images/2025/`, `images/2026/`). Reference them with relative paths, e.g. `images/2026/Name.jpg`. Never embed base64 images.
-- `og-image.jpg` (social preview) stays in the root.
+- Social preview images live in the root, one per year: `og-image-2026.jpg` (used by `index.html`; 1200x630, green background, year in the title, Buddy quote) and `og-image.jpg` (the 2025 version, used by `2025.html`). Each year needs a new file with a new name, because Facebook caches preview images by URL.
 - Every page's CSS is inline in its own `<head>`. There is no shared stylesheet, so a style change must be made in each page that needs it.
 
 ## How we work (important)
@@ -45,7 +45,7 @@ Done: the welcome box now has no heading and reads "More December 2026 carol sin
 ## Rolling over to a new year (each autumn)
 1. Copy the finished `index.html` to `<year>.html` and add the "return to current year" banner (copy it from `2025.html`). Update its title and og:url.
 2. Move that year's flyers to `images/<year>/` and fix the `<img>` paths.
-3. Reset `index.html` to the new year: new title/h1/meta, remove event cards, restore the welcome box, point its archive button **and the footer "Looking for last year?" link** at the previous year's page, and add an empty `images/<newyear>/.gitkeep`.
+3. Make a new `og-image-<newyear>.jpg` and point `index.html`'s og:image/twitter:image at it. Reset `index.html` to the new year: new title/h1/meta, remove event cards, restore the welcome box, point its archive button **and the footer "Looking for last year?" link** at the previous year's page, and add an empty `images/<newyear>/.gitkeep`.
 
 ## Contact
 Event organizers submit to carolsingalong@gmail.com.
