@@ -33,6 +33,7 @@ Conventions:
 - If a link goes to a performer's or organization's page rather than an event page, label the button for what it is (e.g. "His Sinatra on Facebook"), not "Event details".
 - **Flyer pending:** if a host has confirmed but the flyer isn't ready, use the table layout with `<div class="flyer-pending">Flyer Pending</div>` in place of the flyer link/image. When the flyer arrives, swap in the `<a><img></a>` and delete the placeholder.
 - Mention audience singing in the description only when Steve confirms it.
+- **"From Steve" note:** a short personal comment from Steve inside a card, as `<p class="steve-note"><strong>From Steve:</strong> ...</p>`. Used on the Grace Bible and Vineyard cards to describe what the 2025 edition of the service was like. Only use Steve's own words; don't write one for him.
 
 ## Keep as-is
 - The footer "Looking for last year? Browse the 2025 Directory" link: it is the permanent home of the archive link, so the welcome box can move or be removed later without losing it.
