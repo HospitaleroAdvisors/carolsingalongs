@@ -29,7 +29,8 @@ Conventions:
 - Date line: `📅 Sun, Dec 7, 2026 • 5:30 PM - 7:30 PM`. Location line: `📍 Street address, Windsor, ON`.
 - Link button text: "Event details on Facebook" or "Event details on website". Omit if there's no link.
 - Alt text on flyers describes the event.
-- Decorative dividers (Buddy/Jovie quote, participation note) were left out of 2026 while there were only two listings. Bring them back between cards as the list grows, as in `2025.html`.
+- Decorative dividers: the participation note sits between the Vineyard and Grace Cafe cards, and the Buddy/Jovie quote between the Grace Cafe and St. Matthew's cards. As events are added, move them or add separators so no more than about two cards run in a row.
+- If a link goes to a performer's or organization's page rather than an event page, label the button for what it is (e.g. "His Sinatra on Facebook"), not "Event details".
 - **Flyer pending:** if a host has confirmed but the flyer isn't ready, use the table layout with `<div class="flyer-pending">Flyer Pending</div>` in place of the flyer link/image. When the flyer arrives, swap in the `<a><img></a>` and delete the placeholder.
 - Mention audience singing in the description only when Steve confirms it.
 
