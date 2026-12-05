@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://carolsingalongs.org/crawl-ogue-2026/">
+    <meta property="og:title" content="2026 Carol Sing-Along Crawl-ogue">
+    <meta property="og:description" content="Steve's travelogue through Windsor's carol sing-alongs">
+    <meta property="og:image" content="https://carolsingalongs.org/og-image-2026.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="2026 Carol Sing-Along Crawl-ogue">
+    <meta property="twitter:description" content="Steve's travelogue through Windsor's carol sing-alongs">
+    <meta property="twitter:image" content="https://carolsingalongs.org/og-image-2026.jpg">
+
+    <title>2026 Carol Sing-Along Crawl-ogue</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎄%3C/text%3E%3C/svg%3E">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.7;
+            color: #2d3319;
+            background: #faf8f3;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(220, 240, 220, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 245, 230, 0.4) 0%, transparent 50%);
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        
+        /* Header Section - Warm & Inviting */
+        header {
+            background: #1a5632;
+            color: #fffef8;
+            padding: 35px 35px 25px 35px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 24px rgba(26, 86, 50, 0.2);
+            border: 4px solid #2d7045;
+            position: relative;
+        }
+        
+        header::before {
+            content: "🎄";
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 2em;
+        }
+        
+        header::after {
+            content: "🎄";
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 2em;
+        }
+        
+        h1 {
+            font-size: 2.3em;
+            margin-bottom: 18px;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+        
+        .subtitle {
+            font-size: 1.25em;
+            margin-bottom: 0;
+            font-style: italic;
+            color: #e8f4ea;
+            font-weight: 300;
+        }
+        
+        .tagline {
+            margin-top: 20px;
+            font-size: 1em;
+            line-height: 1.8;
+        }
+        
+        .tagline-quote {
+            font-style: italic;
+            font-size: 1em;
+            margin-bottom: 10px;
+            color: #fff9e8;
+        }
+        
+        .tagline-attribution {
+            font-size: 0.9em;
+            text-align: right;
+            color: #ffd966;
+            font-weight: 300;
+        }
+
+        /* "From Steve" note inside an event card */
+        .steve-note {
+            margin: 14px 0 12px 0;
+            padding: 12px 16px;
+            background: #f6ecd3;
+            border-left: 5px solid #e8d598;
+            border-radius: 0 10px 10px 0;
+            color: #3d4531;
+            font-style: italic;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .steve-note strong {
+            color: #c73642;
+            font-style: normal;
+        }
+
+        /* Footer/Contact Section - Friendly Warmth */
+        footer {
+            background: #1a5632;
+            color: #fffef8;
+            padding: 35px 30px;
+            text-align: center;
+            border-radius: 18px;
+            margin-top: 45px;
+            border: 4px solid #2d7045;
+            box-shadow: 0 6px 24px rgba(26, 86, 50, 0.2);
+        }
+        
+        footer h3 {
+            font-size: 1.35em;
+            margin-bottom: 18px;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+        
+        footer a {
+            color: #ffd966;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        
+        footer a:hover {
+            color: #ffe699;
+            text-decoration: underline;
+        }
+        
+        .footer-archive {
+            margin-top: 14px;
+        }
+
+
+        /* Crawl-ogue pages */
+        .back-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+
+        .back-link {
+            background: #c73642;
+            color: #fffef8;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            border: 3px solid #a82d36;
+            font-size: 0.95em;
+            box-shadow: 0 3px 12px rgba(199, 54, 66, 0.25);
+        }
+
+        .back-link:hover { background: #a82d36; }
+
+        .dispatch, .dispatch-card {
+            background: #ffffff;
+            border: 3px solid #2d7045;
+            border-radius: 18px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        .dispatch { padding: 32px 36px; }
+
+        .dispatch-kicker {
+            color: #5a6b4d;
+            font-style: italic;
+            font-size: 0.95em;
+            margin-bottom: 6px;
+        }
+
+        .dispatch h2 {
+            color: #c73642;
+            font-size: 1.9em;
+            font-weight: normal;
+            line-height: 1.25;
+            margin-bottom: 10px;
+        }
+
+        .byline {
+            color: #5a6b4d;
+            font-size: 0.95em;
+            margin-bottom: 22px;
+        }
+
+        .byline a { color: #1a5632; }
+
+        .dispatch p { margin: 0 0 1.1em 0; }
+
+        .dispatch-photo { margin: 24px 0; }
+
+        .dispatch-photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .dispatch-photo figcaption {
+            font-size: 0.9em;
+            font-style: italic;
+            color: #5a6b4d;
+            margin-top: 8px;
+        }
+
+        .photo-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            aspect-ratio: 4 / 3;
+            border: 3px dashed #2d7045;
+            border-radius: 10px;
+            background: #f3f7f1;
+            color: #5a6b4d;
+            font-style: italic;
+            font-size: 1.1em;
+            text-align: center;
+            padding: 12px;
+        }
+
+        .if-you-go {
+            margin: 28px 0 18px 0;
+            padding: 16px 20px;
+            background: #f6ecd3;
+            border-left: 5px solid #e8d598;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .if-you-go strong { color: #c73642; }
+        .if-you-go p { margin: 6px 0 0 0; }
+        .if-you-go a { color: #1a5632; font-weight: bold; }
+
+        .signoff {
+            font-style: italic;
+            color: #2d7045;
+            font-size: 1.15em;
+            margin-top: 6px;
+        }
+
+        .dispatch-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 28px;
+            padding-top: 18px;
+            border-top: 2px solid #e8d598;
+        }
+
+        .dispatch-nav a {
+            display: inline-block;
+            padding: 10px 18px;
+            background: #2d7045;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.9em;
+        }
+
+        .dispatch-nav a:hover { background: #1a5632; }
+        .dispatch-nav .nav-none { color: #7a8266; font-style: italic; font-size: 0.9em; padding: 10px 0; }
+
+        .dispatch-card { padding: 22px 28px; margin-bottom: 22px; }
+        .dispatch-card h2 { font-size: 1.45em; font-weight: normal; margin-bottom: 4px; }
+        .dispatch-card h2 a { color: #c73642; text-decoration: none; }
+        .dispatch-card h2 a:hover { text-decoration: underline; }
+        .dispatch-card .meta { color: #5a6b4d; font-size: 0.95em; margin-bottom: 8px; }
+        .dispatch-card p { margin: 0; color: #3d4531; }
+        .dispatch-card .soon { color: #7a8266; font-style: italic; }
+
+        @media (max-width: 768px) {
+            .container { padding: 20px 15px; }
+            header { padding: 30px 25px 20px 25px; }
+            header::before, header::after { font-size: 1.5em; top: 10px; }
+            h1 { font-size: 1.75em; }
+            .subtitle { font-size: 1.1em; }
+            .dispatch { padding: 22px 18px; }
+            .dispatch h2 { font-size: 1.5em; }
+            .dispatch-card { padding: 18px 18px; }
+            footer { padding: 28px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2026 Carol Sing-Along Crawl-ogue</h1>
+            <p class="subtitle">Steve's travelogue through Windsor's carol sing-alongs</p>
+        </header>
+
+        <div class="back-links">
+            <a class="back-link" href="../index.html">&larr; Carol Sing-Alongs Windsor 2026</a>
+        </div>
+
+        <!-- One card per dispatch, newest first. Copy the card below for each new dispatch. -->
+        <div class="dispatch-card">
+            <h2><a href="festival-of-carols.html">[Dispatch headline]</a></h2>
+            <p class="meta">Festival of Carols @ The Salvation Army - South Windsor Citadel &bull; Sun, Nov 29, 2026</p>
+            <p class="soon">[One-line teaser goes here.]</p>
+        </div>
+
+        <footer>
+            <h3>Comments • Questions • <a href="mailto:carolsingalong@gmail.com">carolsingalong@gmail.com</a></h3>
+            <p class="footer-archive"><a href="../index.html">Back to Carol Sing-Alongs Windsor 2026</a></p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -35,6 +35,16 @@ Conventions:
 - Mention audience singing in the description only when Steve confirms it.
 - **"From Steve" note:** a short personal comment from Steve inside a card, as `<p class="steve-note"><strong>From Steve:</strong> ...</p>`. Used on the Grace Bible and Vineyard cards to describe what the 2025 edition of the service was like. Only use Steve's own words; don't write one for him.
 
+## Dispatches: the 2026 Carol Sing-Along Crawl-ogue
+Steve writes a first-person "dispatch" about events he attends, usually the day after. They live in `crawl-ogue-2026/` (series index at `crawl-ogue-2026/index.html`, one page per dispatch, e.g. `crawl-ogue-2026/festival-of-carols.html`). Series title: "2026 Carol Sing-Along Crawl-ogue" (the hyphen is deliberate), subtitle "Steve's travelogue through Windsor's carol sing-alongs".
+
+- **Steve writes the text; paste it in as he wrote it.** Keep his ellipses, CAPS emphasis, parentheses and asides. Do not smooth, shorten or rewrite. Sign-off is "SG". Typos may be flagged, not silently fixed.
+- **The course (a v1 outline, not a rule):** hook; how he found it; setting and why it matters; the people (first names only, plus one detail each); the turn (surprise, digression, stumped moment); the closing detail or callback; optional "join us at the next stop" box linking to the next event's card; sign-off. Skip or reorder gates freely. Typical length 300 to 600 words.
+- **Photos:** `images/2026/crawl-ogue/<dispatch-name>/`. Only web-sized copies go in this public repo, never originals. Prepare each with `python3 tools/prep_photo.py INPUT OUTPUT.jpg` (fixes rotation, shrinks to 1600px, and strips hidden location/camera data). Each photo gets alt text and a caption ending in a credit line ("Photo: The Salvation Army South Windsor Citadel", "Photo: Steve Grubich"). Do not use someone else's photo until Steve confirms the owner approved it; photos of identifiable people need their approval too.
+- **Layout parts:** lead image (a flyer, room shot or portrait), body with inline photos, optional `.if-you-go` box, previous/next dispatch links in `.dispatch-nav`, back links to the index and to the 2026 page. Copy `crawl-ogue-2026/festival-of-carols.html` for a new dispatch; it contains `.photo-placeholder` boxes to replace with real photos.
+- **Publishing a dispatch:** (1) remove `<meta name="robots" content="noindex">` from the page (the template carries it so unfinished pages are not indexed); (2) point og:image/twitter:image at the dispatch's lead photo (web-sized, ideally 1200x630); (3) add its card to `crawl-ogue-2026/index.html` and link previous/next dispatches; (4) add a "Read Steve's dispatch" button (`social-media-link` style) to the event's card on `index.html`; (5) link the Crawl-ogue from the 2026 page once there is a published dispatch.
+- Naming people: first names only, with a short description. Steve's dispatches do not need hosts' approval, but he offers hosts a preview or a confirmation when their photos are used.
+
 ## Keep as-is
 - The footer "Looking for last year? Browse the 2025 Directory" link: it is the permanent home of the archive link, so the welcome box can move or be removed later without losing it.
 - The design (colors, fonts, rounded cards), the Buddy Hobbs header quote, the FAQ dropdowns, the "About This Guide" box, and the footer with carolsingalong@gmail.com.
