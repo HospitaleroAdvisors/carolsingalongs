@@ -560,11 +560,26 @@
             margin-top: 14px;
         }
 
+        .footer-nav {
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 14px;
+            font-size: 0.95em;
+        }
+
+        .footer-nav a { white-space: nowrap; }
+        .footer-nav .sep { color: #ffd966; opacity: 0.7; }
+
         /* Mobile Responsiveness */
         @media (max-width: 768px) {
             .container {
                 padding: 20px 15px;
             }
+
+            .footer-nav { flex-direction: column; align-items: center; gap: 8px; }
+            .footer-nav .sep { display: none; }
             
             header {
                 padding: 30px 25px 20px 25px;
@@ -929,7 +944,7 @@
         <footer>
             <h3>Comments • Questions • <a href="mailto:carolsingalong@gmail.com">carolsingalong@gmail.com</a></h3>
             <p>Organizing a sing-along this December? Send your event details and flyer to us and we'll get you listed.</p>
-            <p class="footer-archive">Looking for last year? <a href="2025.html">Browse the 2025 Directory</a></p>
+            <p class="footer-nav"><a href="index.html">Carol Sing-Along Event Home</a><span class="sep">•</span><a href="crawl-ogue-2026/index.html">Carol Crawl-ogue Home</a><span class="sep">•</span><a href="2025.html">Browse 2025 Directory</a></p>
         </footer>
     </div>
 

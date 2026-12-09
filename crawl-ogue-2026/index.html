@@ -274,7 +274,7 @@
 
         .photo-right {
             float: right;
-            width: 36%;
+            width: 32%;
             margin: 6px 0 14px 22px;
         }
 
@@ -368,6 +368,52 @@
             cursor: default;
         }
 
+        /* Twin photos (desktop vs phone), flex top links, shared footer nav */
+        .inline-photo {
+            float: right;
+            width: 30%;
+            margin: 4px 0 14px 22px;
+        }
+
+        .inline-photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .inline-photo .cap {
+            display: block;
+            font-size: 0.9em;
+            font-style: italic;
+            color: #5a6b4d;
+            margin-top: 8px;
+            line-height: 1.5;
+        }
+
+        .inline-photo .cap a { color: #1a5632; }
+        .mobile-only { display: none; }
+
+        .top-links {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 6px 18px;
+        }
+
+        .footer-nav {
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 14px;
+            font-size: 0.95em;
+        }
+
+        .footer-nav a { white-space: nowrap; }
+        .footer-nav .sep { color: #ffd966; opacity: 0.7; }
+
         .dispatch-card .card-row { display: flex; gap: 20px; align-items: flex-start; }
         .dispatch-card .card-text { flex: 1; }
 
@@ -422,6 +468,12 @@
             .dispatch h2 { font-size: 1.5em; }
             .photo-right { float: none; width: 100%; margin: 20px 0; }
             .photo-pair { flex-direction: column; }
+            .inline-photo { display: none; }
+            .mobile-only { display: block; }
+            .desk-only { display: none; }
+            .top-links { flex-direction: column; }
+            .footer-nav { flex-direction: column; align-items: center; gap: 8px; }
+            .footer-nav .sep { display: none; }
             .dispatch-card .card-row { flex-direction: column; }
             .dispatch-card img.thumb { width: 100%; }
             .dispatch-card { padding: 18px 18px; }
@@ -436,7 +488,7 @@
             <p class="subtitle">Steve's travelogue through Windsor's carol sing-alongs</p>
         </header>
 
-        <nav class="top-links" aria-label="Site navigation"><a href="../index.html">2026 Event Listings</a><span class="sep">|</span><span class="here">Carol Crawl-ogue Home</span></nav>
+        <nav class="top-links" aria-label="Site navigation"><span class="here">Carol Crawl-ogue Home</span><a href="../index.html">Carol Sing-Along Event Listings</a></nav>
 
         <!-- One card per dispatch, newest first. Copy the card below for each new dispatch. -->
         <div class="dispatch-card">
@@ -461,7 +513,8 @@
 
         <footer>
             <h3>Comments • Questions • <a href="mailto:carolsingalong@gmail.com">carolsingalong@gmail.com</a></h3>
-            <p class="footer-archive"><a href="../index.html">Back to Carol Sing-Alongs Windsor 2026</a></p>
+            <p>Organizing a sing-along this December? Send your event details and flyer to us and we'll get you listed.</p>
+            <p class="footer-nav"><a href="../index.html">Carol Sing-Along Event Home</a><span class="sep">•</span><a href="index.html">Carol Crawl-ogue Home</a><span class="sep">•</span><a href="../2025.html">Browse 2025 Directory</a></p>
         </footer>
     </div>
 </body>

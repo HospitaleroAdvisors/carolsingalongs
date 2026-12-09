@@ -274,7 +274,7 @@
 
         .photo-right {
             float: right;
-            width: 36%;
+            width: 32%;
             margin: 6px 0 14px 22px;
         }
 
@@ -368,6 +368,52 @@
             cursor: default;
         }
 
+        /* Twin photos (desktop vs phone), flex top links, shared footer nav */
+        .inline-photo {
+            float: right;
+            width: 30%;
+            margin: 4px 0 14px 22px;
+        }
+
+        .inline-photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .inline-photo .cap {
+            display: block;
+            font-size: 0.9em;
+            font-style: italic;
+            color: #5a6b4d;
+            margin-top: 8px;
+            line-height: 1.5;
+        }
+
+        .inline-photo .cap a { color: #1a5632; }
+        .mobile-only { display: none; }
+
+        .top-links {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 6px 18px;
+        }
+
+        .footer-nav {
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 14px;
+            font-size: 0.95em;
+        }
+
+        .footer-nav a { white-space: nowrap; }
+        .footer-nav .sep { color: #ffd966; opacity: 0.7; }
+
         .dispatch-card .card-row { display: flex; gap: 20px; align-items: flex-start; }
         .dispatch-card .card-text { flex: 1; }
 
@@ -422,6 +468,12 @@
             .dispatch h2 { font-size: 1.5em; }
             .photo-right { float: none; width: 100%; margin: 20px 0; }
             .photo-pair { flex-direction: column; }
+            .inline-photo { display: none; }
+            .mobile-only { display: block; }
+            .desk-only { display: none; }
+            .top-links { flex-direction: column; }
+            .footer-nav { flex-direction: column; align-items: center; gap: 8px; }
+            .footer-nav .sep { display: none; }
             .dispatch-card .card-row { flex-direction: column; }
             .dispatch-card img.thumb { width: 100%; }
             .dispatch-card { padding: 18px 18px; }
@@ -436,7 +488,7 @@
             <p class="subtitle">Steve's travelogue through Windsor's carol sing-alongs</p>
         </header>
 
-        <nav class="top-links" aria-label="Site navigation"><a href="../index.html">2026 Event Listings</a><span class="sep">|</span><a href="index.html">Carol Crawl-ogue Home</a></nav>
+        <nav class="top-links" aria-label="Site navigation"><a href="index.html">Carol Crawl-ogue Home</a><a href="../index.html">Carol Sing-Along Event Listings</a></nav>
 
         <article class="dispatch">
             <p class="dispatch-kicker">Dispatch from a carol sing-along</p>
@@ -445,10 +497,10 @@
             <h2><em>A Holiday Cheer Tapas of Brass, Classic Chorale &amp; Carol Singing</em></h2>
             <p class="byline">By Steve Grubich &bull; [Date posted]</p>
 
-            <p>The gathering was already settling in the sanctuary when your carol sing-along enthusiast opened the <em>Salvation Army South Windsor Citadel</em> front door.&nbsp; Festive decorations were thoughtfully placed throughout the great room.&nbsp; A back-right seat became my spot for the next few hours.&nbsp; The brass band was milling into their stage-right seats and a moderate sized choir, dressed in professional black, was seated front-left by the very grand piano.&nbsp; Vickie, the warm and hospitable host of weekly Graceful Gatherings and a traditional Carol Sing event...Dec 17th at 1pm…came over to say hello.&nbsp; She was disappointed the Otter Steve Christmas sweater wasn’t worn today. Perhaps Vickie wanted an early opinion gift?&nbsp; In the moment, saving that for the carol sing on the 17th was a better idea.</p>
+            <p>The gathering was already settling in the sanctuary when your carol sing-along enthusiast opened the <em>Salvation Army South Windsor Citadel</em> front door.&nbsp; Festive decorations were thoughtfully placed throughout the great room.&nbsp; A back-right seat became my spot for the next few hours.&nbsp; The brass band was milling into their stage-right seats and a moderate sized choir, dressed in professional black, was seated front-left by the very grand piano.&nbsp; <span class="inline-photo"><img src="../images/2026/crawl-ogue/festival-of-carols/otter-steve-sweater.jpg" alt="An illustrated otter in a red knit hat and a patterned sweater that says STEVE, with the caption: Instead of giving presents this year, Steve has decided to give everyone his opinion." loading="lazy"><span class="cap">The Otter Steve Christmas sweater. Art: <a href="https://www.inotternews.co.uk/">In Otter News</a>.</span></span>Vickie, the warm and hospitable host of weekly Graceful Gatherings and a traditional Carol Sing event...Dec 17th at 1pm…came over to say hello.&nbsp; She was disappointed the Otter Steve Christmas sweater wasn’t worn today. Perhaps Vickie wanted an early opinion gift?&nbsp; In the moment, saving that for the carol sing on the 17th was a better idea.</p>
 
-            <figure class="dispatch-photo photo-right">
-                <img src="../images/2026/crawl-ogue/festival-of-carols/otter-steve-sweater.jpg" alt="An illustrated otter in a red knit hat and a patterned sweater that says STEVE, with the caption: Instead of giving presents this year, Steve has decided to give everyone his opinion.">
+            <figure class="dispatch-photo mobile-only">
+                <img src="../images/2026/crawl-ogue/festival-of-carols/otter-steve-sweater.jpg" alt="An illustrated otter in a red knit hat and a patterned sweater that says STEVE, with the caption: Instead of giving presents this year, Steve has decided to give everyone his opinion." loading="lazy">
                 <figcaption>The Otter Steve Christmas sweater. Art: <a href="https://www.inotternews.co.uk/">In Otter News</a>.</figcaption>
             </figure>
 
@@ -466,10 +518,14 @@
                 <figcaption>The Windsor Classic Chorale performs. Photo: The Salvation Army South Windsor Citadel.</figcaption>
             </figure>
 
+            <figure class="dispatch-photo photo-right desk-only">
+                <img src="../images/2026/crawl-ogue/festival-of-carols/tuba-duo.jpg" alt="Two tuba players performing at music stands on the sanctuary platform." loading="lazy">
+                <figcaption>The tuba duo coaxes the audience back for the second half. Photo: The Salvation Army South Windsor Citadel.</figcaption>
+            </figure>
             <p>The outstanding tapas rounds in the delicious late afternoon holiday meal were a delicate rendition of the intricate <em>Carol of the Bells</em> by the WCC in the middle of the first sitting.&nbsp; Later, a tuba duo coaxed the audience back into the sanctuary with a light hearted pied-piper serenade for the second sitting of holiday cheer.</p>
 
-            <figure class="dispatch-photo photo-right">
-                <img src="../images/2026/crawl-ogue/festival-of-carols/tuba-duo.jpg" alt="Two tuba players performing at music stands on the sanctuary platform.">
+            <figure class="dispatch-photo mobile-only">
+                <img src="../images/2026/crawl-ogue/festival-of-carols/tuba-duo.jpg" alt="Two tuba players performing at music stands on the sanctuary platform." loading="lazy">
                 <figcaption>The tuba duo coaxes the audience back for the second half. Photo: The Salvation Army South Windsor Citadel.</figcaption>
             </figure>
 
@@ -516,7 +572,8 @@
 
         <footer>
             <h3>Comments • Questions • <a href="mailto:carolsingalong@gmail.com">carolsingalong@gmail.com</a></h3>
-            <p class="footer-archive"><a href="../index.html">Back to Carol Sing-Alongs Windsor 2026</a></p>
+            <p>Organizing a sing-along this December? Send your event details and flyer to us and we'll get you listed.</p>
+            <p class="footer-nav"><a href="../index.html">Carol Sing-Along Event Home</a><span class="sep">•</span><a href="index.html">Carol Crawl-ogue Home</a><span class="sep">•</span><a href="../2025.html">Browse 2025 Directory</a></p>
         </footer>
     </div>
 </body>
