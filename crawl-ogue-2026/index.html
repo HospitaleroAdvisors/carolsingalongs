@@ -236,6 +236,8 @@
             margin-top: 8px;
         }
 
+        .dispatch-photo figcaption a { color: #1a5632; }
+
         .photo-placeholder {
             display: flex;
             align-items: center;
@@ -297,20 +299,22 @@
         .event-line a { color: #1a5632; font-weight: bold; text-decoration: none; }
         .event-line a:hover { text-decoration: underline; }
 
+
+        /* Cream signup box, green "join us" card, cream top links, nav buttons */
         .signup-box {
             clear: both;
             margin: 28px 0 22px 0;
-            padding: 20px 24px;
-            background: #1a5632;
-            color: #fffef8;
-            border: 3px solid #2d7045;
-            border-radius: 15px;
+            padding: 18px 22px;
+            background: #f6ecd3;
+            border-left: 5px solid #e8d598;
+            border-radius: 0 10px 10px 0;
             text-align: center;
+            color: #3d4531;
         }
 
-        .signup-box h3 { font-weight: normal; font-size: 1.25em; margin-bottom: 6px; }
+        .signup-box h3 { font-weight: normal; font-size: 1.25em; color: #c73642; margin-bottom: 6px; }
         .signup-box p { margin: 0 0 4px 0; }
-        .signup-box a { color: #ffd966; }
+        .signup-box a { color: #1a5632; font-weight: bold; }
 
         .signup-box .signup-button {
             display: inline-block;
@@ -324,6 +328,45 @@
         }
 
         .signup-box .signup-button.pending { opacity: 0.75; font-style: italic; cursor: default; }
+
+        .join-card {
+            clear: both;
+            background: #1a5632;
+            color: #fffef8;
+            padding: 22px 28px;
+            margin: 28px 0;
+            border-radius: 15px;
+            border: 3px solid #2d7045;
+            box-shadow: 0 4px 16px rgba(26, 86, 50, 0.2);
+            font-style: italic;
+            line-height: 1.7;
+        }
+
+        .join-card a { color: #ffd966; font-weight: bold; }
+
+        .top-links {
+            background: #f6ecd3;
+            border-left: 5px solid #e8d598;
+            border-radius: 0 10px 10px 0;
+            padding: 12px 18px;
+            margin-bottom: 22px;
+            font-size: 0.98em;
+        }
+
+        .top-links a { color: #1a5632; font-weight: bold; }
+        .top-links .sep { margin: 0 10px; color: #b59b4e; }
+        .top-links .here { color: #5a6b4d; }
+
+        .dispatch-nav .nav-disabled {
+            display: inline-block;
+            padding: 10px 18px;
+            background: #dfe3d8;
+            color: #7a8266;
+            border-radius: 25px;
+            font-size: 0.9em;
+            font-style: italic;
+            cursor: default;
+        }
 
         .dispatch-card .card-row { display: flex; gap: 20px; align-items: flex-start; }
         .dispatch-card .card-text { flex: 1; }
@@ -393,9 +436,7 @@
             <p class="subtitle">Steve's travelogue through Windsor's carol sing-alongs</p>
         </header>
 
-        <div class="back-links">
-            <a class="back-link" href="../index.html">&larr; Carol Sing-Alongs Windsor 2026</a>
-        </div>
+        <nav class="top-links" aria-label="Site navigation"><a href="../index.html">2026 Event Listings</a><span class="sep">|</span><span class="here">Carol Crawl-ogue Home</span></nav>
 
         <!-- One card per dispatch, newest first. Copy the card below for each new dispatch. -->
         <div class="dispatch-card">
