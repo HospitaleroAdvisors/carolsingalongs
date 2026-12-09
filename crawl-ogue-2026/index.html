@@ -270,6 +270,74 @@
             margin-top: 6px;
         }
 
+        .photo-right {
+            float: right;
+            width: 36%;
+            margin: 6px 0 14px 22px;
+        }
+
+        .photo-pair {
+            display: flex;
+            gap: 16px;
+            margin: 24px 0;
+            clear: both;
+        }
+
+        .photo-pair .dispatch-photo { flex: 1; margin: 0; }
+        .dispatch-photo.full { clear: both; }
+        .dispatch::after { content: ""; display: block; clear: both; }
+
+        .event-line {
+            margin: 0 0 14px 0;
+            font-size: 1.05em;
+            color: #1a5632;
+            line-height: 1.5;
+        }
+
+        .event-line a { color: #1a5632; font-weight: bold; text-decoration: none; }
+        .event-line a:hover { text-decoration: underline; }
+
+        .signup-box {
+            clear: both;
+            margin: 28px 0 22px 0;
+            padding: 20px 24px;
+            background: #1a5632;
+            color: #fffef8;
+            border: 3px solid #2d7045;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .signup-box h3 { font-weight: normal; font-size: 1.25em; margin-bottom: 6px; }
+        .signup-box p { margin: 0 0 4px 0; }
+        .signup-box a { color: #ffd966; }
+
+        .signup-box .signup-button {
+            display: inline-block;
+            margin: 10px 0 8px 0;
+            padding: 12px 26px;
+            background: #c73642;
+            color: #fffef8;
+            border: 3px solid #a82d36;
+            border-radius: 50px;
+            text-decoration: none;
+        }
+
+        .signup-box .signup-button.pending { opacity: 0.75; font-style: italic; cursor: default; }
+
+        .dispatch-card .card-row { display: flex; gap: 20px; align-items: flex-start; }
+        .dispatch-card .card-text { flex: 1; }
+
+        .dispatch-card img.thumb {
+            width: 190px;
+            flex-shrink: 0;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .dispatch-card .read-link { display: inline-block; margin-top: 10px; color: #1a5632; font-weight: bold; }
+
         .dispatch-nav {
             display: flex;
             flex-wrap: wrap;
@@ -309,6 +377,10 @@
             .subtitle { font-size: 1.1em; }
             .dispatch { padding: 22px 18px; }
             .dispatch h2 { font-size: 1.5em; }
+            .photo-right { float: none; width: 100%; margin: 20px 0; }
+            .photo-pair { flex-direction: column; }
+            .dispatch-card .card-row { flex-direction: column; }
+            .dispatch-card img.thumb { width: 100%; }
             .dispatch-card { padding: 18px 18px; }
             footer { padding: 28px 20px; }
         }
@@ -327,9 +399,23 @@
 
         <!-- One card per dispatch, newest first. Copy the card below for each new dispatch. -->
         <div class="dispatch-card">
-            <h2><a href="festival-of-carols.html">[Dispatch headline]</a></h2>
-            <p class="meta">Festival of Carols @ The Salvation Army - South Windsor Citadel &bull; Sun, Nov 29, 2026</p>
-            <p class="soon">[One-line teaser goes here.]</p>
+            <div class="card-row">
+                <a href="festival-of-carols.html"><img class="thumb" src="../images/2026/Festival_of_Carols_Salvation_Army_Nov_29.jpg" alt="Festival of Carols with The Salvation Army event flyer"></a>
+                <div class="card-text">
+                    <h2><a href="festival-of-carols.html"><em>A Holiday Cheer Tapas of Brass, Classic Chorale &amp; Carol Singing</em></a></h2>
+                    <p class="meta">Festival of Carols @ The Salvation Army - South Windsor Citadel &bull; Sun, Nov 29, 2026</p>
+                    <p>The holiday tapas began not with an announcement but rather the brass band serving up a cheerful number.</p>
+                    <a class="read-link" href="festival-of-carols.html">Read the dispatch &rarr;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Signup box: replace the pending button with the Google Form link before this page goes live -->
+        <div class="signup-box">
+            <h3>Follow the crawl</h3>
+            <p>Get an occasional email when there's a new dispatch or listing.</p>
+            <span class="signup-button pending">Sign-up link coming soon</span>
+            <p>Or email <a href="mailto:carolsingalong@gmail.com">carolsingalong@gmail.com</a></p>
         </div>
 
         <footer>
