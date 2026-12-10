@@ -34,7 +34,7 @@ Conventions:
 - If a link goes to a performer's or organization's page rather than an event page, label the button for what it is (e.g. "His Sinatra on Facebook"), not "Event details".
 - **Flyer pending:** if a host has confirmed but the flyer isn't ready, use the table layout with `<div class="flyer-pending">Flyer Pending</div>` in place of the flyer link/image. When the flyer arrives, swap in the `<a><img></a>` and delete the placeholder.
 - Mention audience singing in the description only when Steve confirms it.
-- **Exceptions that are not sing-alongs** (for example the Dec 25 Rector's Christmas Dinner at St. Matthew's, which Steve listed as a good community event) must say so at the start of the description, in bold: "Not a sing-along: ...".
+- **Exceptions that are not sing-alongs** (for example the Dec 25 Rector's Christmas Dinner at St. Matthew's, which Steve listed as a good community event): Steve chose to leave the "Not a sing-along" line off that card, because the card itself (title, dinner wording, "Admission is free") makes clear it is a dinner. For any future exception, ask Steve whether the description should say so.
 - **"From Steve" note:** a short personal comment from Steve inside a card, as `<p class="steve-note"><strong>From Steve:</strong> ...</p>`. Used on the Grace Bible and Vineyard cards to describe what the 2025 edition of the service was like. Only use Steve's own words; don't write one for him.
 
 ## Dispatches: the 2026 Carol Sing-Along Crawl-ogue
