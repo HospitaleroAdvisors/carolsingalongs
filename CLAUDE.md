@@ -30,10 +30,11 @@ Conventions:
 - Date line: `📅 Sun, Dec 7, 2026 • 5:30 PM - 7:30 PM`. Location line: `📍 Street address, Windsor, ON`.
 - Link button text: "Event details on Facebook" or "Event details on website". Omit if there's no link.
 - Alt text on flyers describes the event.
-- Decorative dividers: the Buddy "New York City" quote sits between the Roseland-Trinity and Grace Bible cards, the participation note between the Vineyard and Grace Cafe cards, and the Buddy/Jovie quote between the Grace Cafe and St. Matthew's cards. As events are added, move them or add separators so no more than about two cards run in a row.
+- Decorative dividers: the Buddy "New York City" quote sits between the Grace Bible and Malden Road cards, the participation note between the Vineyard and Grace Cafe cards, and the Buddy/Jovie quote between the Grace Cafe and St. Matthew's cards. As events are added, move them or add separators so no more than about two cards run in a row.
 - If a link goes to a performer's or organization's page rather than an event page, label the button for what it is (e.g. "His Sinatra on Facebook"), not "Event details".
 - **Flyer pending:** if a host has confirmed but the flyer isn't ready, use the table layout with `<div class="flyer-pending">Flyer Pending</div>` in place of the flyer link/image. When the flyer arrives, swap in the `<a><img></a>` and delete the placeholder.
 - Mention audience singing in the description only when Steve confirms it.
+- **Exceptions that are not sing-alongs** (for example the Dec 25 Rector's Christmas Dinner at St. Matthew's, which Steve listed as a good community event): end the description with an italic note in a separate `<p class="event-description">`, in Steve's wording ("Please note: this event is not a carol sing-along. It's an exceptional social experience gift on Christmas Day."). For any future exception, ask Steve for the wording.
 - **"From Steve" note:** a short personal comment from Steve inside a card, as `<p class="steve-note"><strong>From Steve:</strong> ...</p>`. Used on the Grace Bible and Vineyard cards to describe what the 2025 edition of the service was like. Only use Steve's own words; don't write one for him.
 
 ## Dispatches: the 2026 Carol Sing-Along Crawl-ogue
