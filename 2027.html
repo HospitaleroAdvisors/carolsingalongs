@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://carolsingalongs.org">
+    <meta property="og:title" content="Carol Sing-Alongs Windsor 2027">
+    <meta property="og:description" content="Participatory carol singing events in Windsor in December 2027">
+    <meta property="og:image" content="https://carolsingalongs.org/og-image-2026.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carol Sing-Alongs Windsor 2027">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://carolsingalongs.org">
+    <meta property="twitter:title" content="Carol Sing-Alongs Windsor 2027">
+    <meta property="twitter:description" content="Participatory carol singing events in Windsor in December 2027">
+    <meta property="twitter:image" content="https://carolsingalongs.org/og-image-2026.jpg">
+    
+    <meta name="robots" content="noindex"><!-- remove at launch; make og-image-2027.jpg and update og:image/twitter:image -->
+    <title>Carol Sing-Alongs Windsor 2027</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎄%3C/text%3E%3C/svg%3E">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.7;
+            color: #2d3319;
+            background: #faf8f3;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(220, 240, 220, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 245, 230, 0.4) 0%, transparent 50%);
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        
+        /* Header Section - Warm & Inviting */
+        header {
+            background: #1a5632;
+            color: #fffef8;
+            padding: 35px 35px 25px 35px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 24px rgba(26, 86, 50, 0.2);
+            border: 4px solid #2d7045;
+            position: relative;
+        }
+        
+        header::before {
+            content: "🎄";
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 2em;
+        }
+        
+        header::after {
+            content: "🎄";
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 2em;
+        }
+        
+        h1 {
+            font-size: 2.3em;
+            margin-bottom: 18px;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+        
+        .subtitle {
+            font-size: 1.25em;
+            margin-bottom: 0;
+            font-style: italic;
+            color: #e8f4ea;
+            font-weight: 300;
+        }
+        
+        .tagline {
+            margin-top: 20px;
+            font-size: 1em;
+            line-height: 1.8;
+        }
+        
+        .tagline-quote {
+            font-style: italic;
+            font-size: 1em;
+            margin-bottom: 10px;
+            color: #fff9e8;
+        }
+        
+        .tagline-attribution {
+            font-size: 0.9em;
+            text-align: right;
+            color: #ffd966;
+            font-weight: 300;
+        }
+
+        /* Section Headers - Organic Feel */
+        .section-header {
+            background: #c73642;
+            color: #fffef8;
+            padding: 18px 30px;
+            margin: 45px 0 30px 0;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 1.7em;
+            box-shadow: 0 3px 12px rgba(199, 54, 66, 0.25);
+            border: 3px solid #a82d36;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+        
+        /* Accordion FAQ Styling */
+        .faq-container {
+            margin: 30px 0;
+        }
+        
+        .accordion-item {
+            margin-bottom: 15px;
+        }
+        
+        .accordion-header {
+            background: #1a5632;
+            color: #fffef8;
+            padding: 18px 25px;
+            border-radius: 12px;
+            border: 3px solid #2d7045;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 10px rgba(26, 86, 50, 0.15);
+            font-size: 1.1em;
+            font-weight: normal;
+        }
+        
+        .accordion-header:hover {
+            background: #2d7045;
+            box-shadow: 0 4px 14px rgba(26, 86, 50, 0.25);
+        }
+        
+        .accordion-icon {
+            font-size: 1.3em;
+            transition: transform 0.3s ease;
+            color: #ffd966;
+        }
+        
+        .accordion-item.active .accordion-icon {
+            transform: rotate(45deg);
+        }
+        
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            background: #ffffff;
+            border: 3px solid #2d7045;
+            border-top: none;
+            border-radius: 0 0 12px 12px;
+            margin-top: -3px;
+        }
+        
+        /* Hide the panel's borders while closed (a 0-height box still draws them) */
+        .accordion-item:not(.active) .accordion-content {
+            border-width: 0;
+        }
+
+        .accordion-header {
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+        }
+
+        .accordion-header:focus-visible {
+            outline: 3px solid #ffd966;
+            outline-offset: 2px;
+        }
+        
+        .accordion-inner {
+            padding: 20px 25px;
+            color: #2d3319;
+            line-height: 1.7;
+        }
+        
+        .accordion-inner ul {
+            margin: 15px 0 0 0;
+            padding: 0;
+            list-style: none;
+        }
+        
+        .accordion-inner li {
+            padding: 8px 0;
+            padding-left: 0;
+        }
+        
+        /* Radio Interview Embed Section */
+        .radio-embed-section {
+            margin: 35px 0;
+        }
+        
+        .radio-embed-label {
+            color: #1a5632;
+            font-size: 1.15em;
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .radio-embed-container {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+        
+        /* Participation Note & Buddy Quote Dividers - Green Style */
+        .participation-note, .buddy-quote-divider {
+            background: #1a5632;
+            color: #fffef8;
+            padding: 25px 30px;
+            margin: 35px 0;
+            border-radius: 15px;
+            border: 3px solid #2d7045;
+            box-shadow: 0 4px 16px rgba(26, 86, 50, 0.2);
+            font-family: 'Georgia', serif;
+            font-size: 1em;
+            line-height: 1.7;
+            font-style: italic;
+        }
+        
+        .buddy-quote-divider .tagline-quote {
+            display: inline;
+            color: #fff9e8;
+        }
+        
+        .buddy-quote-divider .tagline-attribution {
+            display: inline;
+            color: #ffd966;
+            font-weight: 300;
+        }
+        
+        /* Event Cards - Warm & Personal */
+        .event-card {
+            background: #ffffff;
+            border: 3px solid #2d7045;
+            border-radius: 18px;
+            padding: 24px 28px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .event-card::before {
+            content: "🔔";
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.5em;
+            opacity: 0.3;
+        }
+        
+        .event-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(45, 112, 69, 0.15);
+            border-color: #1a5632;
+        }
+        
+        /* Riverside United Event - Original Flexbox Layout with Portrait Flyer */
+        .riverside-event {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        
+        .event-content {
+            flex: 1;
+        }
+        
+        .event-flyer {
+            flex-shrink: 0;
+        }
+        
+        .event-flyer a {
+            display: block;
+        }
+        
+        .event-flyer img {
+            max-width: 250px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        
+        .event-flyer img:hover {
+            transform: scale(1.02);
+        }
+        
+        /* Salvation Army - Table Structure for Landscape Flyer */
+        .event-title-outside {
+            color: #c73642;
+            font-size: 1.55em;
+            margin-bottom: 12px;
+            font-weight: normal;
+            width: 100%;
+        }
+        
+        .event-table {
+            width: 100%;
+        }
+        
+        .text-column {
+            padding-right: 20px;
+            vertical-align: top;
+        }
+        
+        .flyer-column {
+            vertical-align: top;
+            text-align: right;
+        }
+        
+        .flyer-column img {
+            max-width: 400px;
+            max-height: 300px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        
+        .flyer-column img:hover {
+            transform: scale(1.02);
+        }
+        
+        .flyer-pending {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 400px;
+            max-width: 100%;
+            aspect-ratio: 1427 / 1102;
+            margin-left: auto;
+            border: 3px dashed #2d7045;
+            border-radius: 10px;
+            background: #f3f7f1;
+            color: #5a6b4d;
+            font-size: 1.3em;
+            font-style: italic;
+        }
+
+        .event-title {
+            color: #c73642;
+            font-size: 1.55em;
+            margin-bottom: 12px;
+            font-weight: normal;
+            letter-spacing: 0.3px;
+        }
+        
+        .event-date-time {
+            color: #1a5632;
+            font-size: 1.15em;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .event-location {
+            color: #5a6b4d;
+            font-size: 1em;
+            margin-bottom: 16px;
+        }
+        
+        .event-description {
+            color: #3d4531;
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+        
+        .event-description a { color: #1a5632; font-weight: bold; }
+        .event-description a[href^="tel:"] { white-space: nowrap; }
+
+        .placeholder-note {
+            color: #7a8266;
+            font-style: italic;
+            font-size: 0.92em;
+        }
+        
+        .social-media-link {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 10px 18px;
+            background: #2d7045;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.9em;
+            transition: all 0.3s;
+        }
+        
+        .social-media-link:hover {
+            background: #1a5632;
+            transform: scale(1.05);
+        }
+        
+        .social-media-placeholder {
+            color: #999;
+            font-style: italic;
+            font-size: 0.88em;
+            margin-top: 10px;
+        }
+        
+        /* 2027 Welcome */
+        .welcome-card {
+            background: #ffffff;
+            border: 3px solid #2d7045;
+            border-radius: 18px;
+            padding: 30px 28px;
+            margin: 35px 0;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        .welcome-card h2 {
+            color: #c73642;
+            font-size: 1.55em;
+            font-weight: normal;
+            margin-bottom: 14px;
+        }
+
+        .directory-button {
+            display: inline-block;
+            margin: 22px 0 8px 0;
+            padding: 16px 34px;
+            background: #c73642;
+            color: #fffef8;
+            border: 3px solid #a82d36;
+            border-radius: 50px;
+            font-size: 1.2em;
+            text-decoration: none;
+            box-shadow: 0 3px 12px rgba(199, 54, 66, 0.25);
+            transition: all 0.3s;
+        }
+
+        .directory-button:hover { background: #a82d36; transform: scale(1.04); }
+
+        .organizer-note {
+            margin-top: 22px;
+            color: #3d4531;
+        }
+
+        .organizer-note a { color: #1a5632; font-weight: bold; }
+
+        /* "From Steve" note inside an event card */
+        .steve-note {
+            margin: 14px 0 12px 0;
+            padding: 12px 16px;
+            background: #f6ecd3;
+            border-left: 5px solid #e8d598;
+            border-radius: 0 10px 10px 0;
+            color: #3d4531;
+            font-style: italic;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .steve-note strong {
+            color: #c73642;
+            font-style: normal;
+        }
+
+        /* About Section - Personal Touch */
+        .about-section {
+            background: #ead9b8;
+            border: 4px solid #e8d598;
+            border-radius: 18px;
+            padding: 30px 35px;
+            margin: 40px 0;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+            position: relative;
+            font-family: 'Georgia', serif;
+        }
+        
+        .about-section::before {
+            content: "✨";
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 1.8em;
+        }
+        
+        .about-section h2 {
+            color: #c73642;
+            font-size: 1.75em;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+        
+        .about-section p {
+            font-size: 1em;
+            line-height: 1.7;
+            color: #3d4531;
+        }
+        
+        .about-attribution {
+            font-style: italic;
+            color: #2d7045;
+            font-size: 1.05em;
+        }
+        
+        /* Footer/Contact Section - Friendly Warmth */
+        footer {
+            background: #1a5632;
+            color: #fffef8;
+            padding: 35px 30px;
+            text-align: center;
+            border-radius: 18px;
+            margin-top: 45px;
+            border: 4px solid #2d7045;
+            box-shadow: 0 6px 24px rgba(26, 86, 50, 0.2);
+        }
+        
+        footer h3 {
+            font-size: 1.35em;
+            margin-bottom: 18px;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+        
+        footer a {
+            color: #ffd966;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        
+        footer a:hover {
+            color: #ffe699;
+            text-decoration: underline;
+        }
+        
+        .footer-archive {
+            margin-top: 14px;
+        }
+
+        .footer-nav {
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 14px;
+            font-size: 0.95em;
+        }
+
+        .footer-nav a { white-space: nowrap; }
+        .footer-signup { margin-top: 8px; font-size: 0.95em; }
+        footer h3 a { overflow-wrap: anywhere; }
+        .footer-nav .sep { color: #ffd966; opacity: 0.7; }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            .footer-nav { flex-direction: column; align-items: center; gap: 8px; }
+            .footer-nav .sep { display: none; }
+            
+            header {
+                padding: 30px 25px 20px 25px;
+            }
+            
+            header::before,
+            header::after {
+                font-size: 1.5em;
+                top: 10px;
+            }
+            
+            h1 {
+                font-size: 1.75em;
+            }
+            
+            .subtitle {
+                font-size: 1.1em;
+            }
+            
+            .tagline {
+                font-size: 1em;
+            }
+            
+            .section-header {
+                font-size: 1.4em;
+                padding: 15px 25px;
+            }
+            
+            .accordion-header {
+                font-size: 1em;
+                padding: 15px 20px;
+            }
+            
+            .accordion-inner {
+                padding: 18px 20px;
+            }
+            
+            .event-card {
+                padding: 22px 20px;
+            }
+            
+            .event-title {
+                font-size: 1.3em;
+            }
+            
+            .event-date-time {
+                font-size: 1.05em;
+            }
+            
+            .about-section {
+                padding: 28px 25px;
+            }
+            
+            /* Mobile: Stack flyer below content for both layouts */
+            .riverside-event {
+                flex-direction: column;
+            }
+            
+            .event-flyer {
+                width: 100%;
+            }
+            
+            .event-flyer img {
+                max-width: 100%;
+            }
+            
+            /* Mobile: Stack table cells */
+            .event-table,
+            .event-table tbody,
+            .event-table tr,
+            .event-table td {
+                display: block;
+                width: 100%;
+            }
+            
+            .text-column {
+                padding-right: 0;
+                margin-bottom: 20px;
+            }
+            
+            .flyer-column {
+                text-align: center;
+            }
+            
+            .flyer-column img {
+                max-width: 100%;
+                max-height: none;
+            }
+
+            .flyer-pending {
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>Carol Sing-Alongs Windsor 2027</h1>
+            <p class="subtitle">Participatory sing-along events to belt out Christmas carols together</p>
+            <div class="tagline">
+                <div class="tagline-quote">"The best way to spread Christmas cheer is singing loud for all to hear."</div>
+                <div class="tagline-attribution">~ Buddy Hobbs (Elf the movie)</div>
+            </div>
+        </header>
+
+        <!-- Welcome (stays at the top while the page has few or no events; move down into the card list as events fill in) -->
+        <div class="welcome-card">
+            <p>Carol sing-alongs for December 2027 will be listed here as local churches and community groups confirm their dates. Check back in the fall, and in the meantime, see what Windsor sang along to in 2026.</p>
+            <!-- At rollover, point this at 2026.html -->
+            <a href="index.html" class="directory-button">Browse the 2026 Directory &rarr;</a>
+            <p class="organizer-note">Organizing a sing-along this December? Send your event details and flyer to <a href="mailto:carolsingalong@gmail.com">carolsingalong@gmail.com</a> and we'll get you listed.</p>
+        </div>
+
+        <div class="faq-container">
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <span>What is a carol sing-along?</span>
+                    <span class="accordion-icon">+</span>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-inner">
+                        Most of them follow a simple, welcoming format - you gather, sing carols together for 45 minutes to an hour, then coffee and cookies and conversation. Some events have a special twist - like the Lessons and Carols service where singing carols together is woven in between Bible readings telling the Christmas story.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="about-section">
+            <h2>About This Guide</h2>
+            <p>After years of carol sing-along filled Decembers in Edmonton, I wondered if similar experiences were available in Windsor too. This guide is proof the answer is YES! I'm looking forward to singing along and co-creating some Christmas cheer with you. <span class="about-attribution">~ Steve Grubich</span></p>
+        </div>
+
+        <!-- Footer/Contact -->
+        <footer>
+            <h3>Comments • Questions • <a href="mailto:carolsingalong@gmail.com">carolsingalong@gmail.com</a></h3>
+            <p>Organizing a sing-along this December? Send your event details and flyer to us and we'll get you listed.</p>
+            <p class="footer-signup">Want to know about event and dispatch updates? <a href="https://forms.gle/MCgEjxTn9TTep8746" target="_blank" rel="noopener">Get Carol Sing-Along News</a></p>
+            <p class="footer-nav"><a href="index.html">Carol Sing-Along Event Home</a><span class="sep">•</span><a href="crawl-ogue-2026/index.html">Carol Crawl-ogue Home</a><span class="sep">•</span><a href="archive.html">Browse the Archive</a></p>
+        </footer>
+    </div>
+
+    <script>
+        // Accordion: event delegation, works for mouse, touch and keyboard.
+        (function () {
+            function setOpen(item, open) {
+                var header = item.querySelector('.accordion-header');
+                var content = item.querySelector('.accordion-content');
+                item.classList.toggle('active', open);
+                header.setAttribute('aria-expanded', open ? 'true' : 'false');
+                content.style.maxHeight = open ? content.scrollHeight + 'px' : '0px';
+            }
+            function toggle(header) {
+                var item = header.closest('.accordion-item');
+                if (item) setOpen(item, !item.classList.contains('active'));
+            }
+            document.querySelectorAll('.accordion-header').forEach(function (h) {
+                h.setAttribute('role', 'button');
+                h.setAttribute('tabindex', '0');
+                h.setAttribute('aria-expanded', 'false');
+            });
+            document.addEventListener('click', function (e) {
+                var h = e.target.closest('.accordion-header');
+                if (h) toggle(h);
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key !== 'Enter' && e.key !== ' ') return;
+                var h = e.target.closest && e.target.closest('.accordion-header');
+                if (h) { e.preventDefault(); toggle(h); }
+            });
+            // Keep open panels correctly sized on rotate/resize.
+            window.addEventListener('resize', function () {
+                document.querySelectorAll('.accordion-item.active').forEach(function (item) {
+                    var c = item.querySelector('.accordion-content');
+                    c.style.maxHeight = c.scrollHeight + 'px';
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
