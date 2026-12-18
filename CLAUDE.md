@@ -66,6 +66,11 @@ Steve writes a first-person "dispatch" about events he attends, usually the day 
 ## When the first 2026 event is added
 Done: the welcome box now has no heading and reads "More December 2026 carol sing-alongs are being added...", with the "Browse the 2025 Directory" button and organizer email. Steve kept the "December" framing even though the first event is Nov 29. Propose any further wording changes in chat first and wait for his approval.
 
+## 2027 starter page and dormant period
+- `2027.html` is a **draft starter page** for next year (merged in PR 29): header, welcome card at the top ("Carol sing-alongs for December 2027 will be listed here...", with a "Browse the 2026 Directory" button), the "What is a carol sing-along?" dropdown, About This Guide and the shared footer. No events. It is `noindex` and not in `archive.html`. `images/2027/.gitkeep` exists.
+- **The site is dormant until Nov 2027**, after the 2026 event "experience portraits" are posted (they are in Steve's authoring pipeline).
+- At launch (Nov 2027): finish the "Rolling over" steps below, but start from `2027.html` instead of resetting `index.html`: copy the finished `index.html` to `2026.html` (with the return banner), then make `2027.html` the new `index.html`. Remove its `noindex` line, make `og-image-2027.jpg` and point og:image/twitter:image at it, point the welcome button at `2026.html`, change the footer's Crawl-ogue link to `crawl-ogue-2027/` once that exists, and update `archive.html`.
+
 ## Rolling over to a new year (each autumn)
 1. Copy the finished `index.html` to `<year>.html` and add the "return to current year" banner (copy it from `2025.html`). Update its title and og:url.
 2. Move that year's flyers to `images/<year>/` and fix the `<img>` paths.
