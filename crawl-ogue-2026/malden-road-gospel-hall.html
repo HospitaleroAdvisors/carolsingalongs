@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="robots" content="noindex">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Open Graph / Facebook -->
@@ -293,7 +292,8 @@
         .collage { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; clear: both; }
         .collage .dispatch-photo { margin: 0; }
         .collage .dispatch-photo.tall { grid-row: span 2; }
-        .collage .dispatch-photo.tall img { height: 100%; object-fit: cover; }
+        .collage .dispatch-photo.tall { display: flex; flex-direction: column; }
+        .collage .dispatch-photo.tall img { flex: 1 1 0; height: 0; min-height: 300px; object-fit: cover; }
         .photo-pair .dispatch-photo { flex: 1; margin: 0; }
         .dispatch-photo.full { clear: both; }
         .dispatch::after { content: ""; display: block; clear: both; }
@@ -482,7 +482,7 @@
             .photo-right { float: none; width: 100%; margin: 20px 0; }
             .photo-pair { flex-direction: column; }
             .collage { grid-template-columns: 1fr; }
-            .collage .dispatch-photo.tall img { height: auto; }
+            .collage .dispatch-photo.tall img { flex: none; height: auto; min-height: 0; }
             .inline-photo { display: none; }
             .mobile-only { display: block; }
             .desk-only { display: none; }
@@ -514,13 +514,13 @@
 
             <p>He walked up with his hand offered to shake, asking, "Are you here for our carol service?"&nbsp; I've been to a lot of these events across Edmonton and Windsor — being greeted, in the parking lot, before I reach the front door was a first.</p>
 
-            <p><span class="inline-photo wide"><img src="../images/2026/crawl-ogue/malden-road-gospel-hall/sanctuary.jpg" alt="Congregation seated in rows facing an elder at the front of the Malden Road Gospel Hall sanctuary, with a lyric screen to the right" loading="lazy"><span class="cap">An elder leads the singing from the front, lyrics on the screen to the right. Photo: Steve Grubich.</span></span>The carol sing-along started promptly at noon with the most low tech setup to date – one of the elders standing at the front and a single screen to our right displaying the lyrics.&nbsp; “Now let’s sing together a selection of carols with strong connection to Scripture”, he says.</p>
+            <p><span class="inline-photo wide"><img src="../images/2026/crawl-ogue/malden-road-gospel-hall/sanctuary.jpg" alt="Congregation seated in rows facing an elder at a podium at the front of the Malden Road Gospel Hall sanctuary, with a single screen to the right" loading="lazy"><span class="cap">An elder leads the singing from the front, with a single screen to the right. Photo: Steve Grubich.</span></span>The carol sing-along started promptly at noon with the most low tech setup to date – one of the elders standing at the front and a single screen to our right displaying the lyrics.&nbsp; “Now let’s sing together a selection of carols with strong connection to Scripture”, he says.</p>
 
             <p>My seat selection, three quarters from the front, turned out to be good fortune.&nbsp; A sense of being in a choir developed as the density of strong voices behind me passed by.&nbsp; An hour of singing was guided with the brisk, dutiful charm of a single elder.</p>
 
             <figure class="dispatch-photo mobile-only">
-                <img src="../images/2026/crawl-ogue/malden-road-gospel-hall/sanctuary.jpg" alt="Congregation seated in rows facing an elder at the front of the Malden Road Gospel Hall sanctuary, with a lyric screen to the right" loading="lazy">
-                <figcaption>An elder leads the singing from the front, lyrics on the screen to the right. Photo: Steve Grubich.</figcaption>
+                <img src="../images/2026/crawl-ogue/malden-road-gospel-hall/sanctuary.jpg" alt="Congregation seated in rows facing an elder at a podium at the front of the Malden Road Gospel Hall sanctuary, with a single screen to the right" loading="lazy">
+                <figcaption>An elder leads the singing from the front, with a single screen to the right. Photo: Steve Grubich.</figcaption>
             </figure>
 
             <p style="clear:both"><span class="inline-photo wide left"><img src="../images/2026/crawl-ogue/malden-road-gospel-hall/foyer.jpg" alt="Members of Malden Road Gospel Hall gathered in the foyer after the service" loading="lazy"><span class="cap">Members gather in the foyer. Photo: Steve Grubich.</span></span>In their 110th year as a congregation and fourth year at their current location on the border between LaSalle and Windsor, Malden Road Gospel Hall is an interesting community quietly living their lives in accordance with their beliefs within the Canadian mosaic.&nbsp; Adult men wore suits.&nbsp; Many approached to shake hands and welcome me.&nbsp; Adult women wore hats or head scarves in the sanctuary where we sang carols and led the serving in the dining hall.&nbsp; There is no figurehead like a priest or pastor who leads the community.&nbsp; The adults work together and “find their lanes to contribute” as Phil the Sunday School organizer described it.</p>
